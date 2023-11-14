@@ -11,3 +11,4 @@ Welcome to the Frontend wiki!
 ♻️ |recycle|Refactor|코드를 리팩토링 했을 때
 💄 |lipstick|Design|UI/스타일추가/수정
 🔖 |bookmark|Chore|외부 라이브러리 임포트 등의 작업을 완료했을 때
+🙈 |see_no_evil|Add or Update|.gitignore 추가/수정
